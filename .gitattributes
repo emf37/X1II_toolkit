@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.bin binary
+work/mcu/* binary
+work/mips_tools/oobread binary
+work/web/ingenic/debian_mtd/x2008/x/usr/sbin/* binary
+x1ii_full/* -text
